@@ -1110,14 +1110,8 @@ const checkoutLinks = document.querySelectorAll('a[href*="pay.kiwify.com.br"]');
     currency: 'BRL'
   };
 
-  // InitiateCheckout: qualquer clique que leve ao checkout da Kiwify.
-  // ATENÇÃO: se o Pixel também estiver configurado na Kiwify, ela já dispara
-  // InitiateCheckout no checkout — nesse caso remova este bloco para não contar em dobro.
-  checkoutLinks.forEach(function(a){
-    a.addEventListener('click', function(){
-      fbq('track', 'InitiateCheckout', productData);
-    });
-  });
+  // InitiateCheckout e Purchase são disparados pelo Pixel configurado na Kiwify,
+  // no próprio checkout. Não dispare aqui para não contar em dobro.
 
   // ViewContent: dispara quando a seção de preço entra na tela
   if ('IntersectionObserver' in window) {
