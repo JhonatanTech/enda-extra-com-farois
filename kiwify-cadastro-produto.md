@@ -116,10 +116,11 @@ De R$ 97,00 por R$ 37,00
 
 Justificativa que você pode usar na página: o ebook ensina a cobrar R$150 por serviço. O primeiro cliente paga o investimento quatro vezes.
 
-⚠️ Se mudar o preço, atualize em **três** lugares:
+⚠️ Se mudar o preço, atualize em **quatro** lugares:
 1. Kiwify
-2. `const PRICE` no final do `index.html`
-3. `"price": "27.90"` no bloco JSON-LD do `index.html`
+2. O texto "37,90" no `index.html` (aparece 3 vezes: herói, card de preço e barra fixa do celular)
+3. `const PRICE_VALUE` no final do `index.html` (valor enviado ao Pixel)
+4. `"price": "37.90"` no bloco JSON-LD do `index.html`
 
 ---
 
