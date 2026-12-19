@@ -611,6 +611,13 @@ section{position:relative;padding:110px 0;}
 
 /* ================= PROOF (before/after) ================= */
 .proof{background:#0d131b;}
+.guides{padding:80px 0;}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;}
+.guide-card{display:flex;flex-direction:column;gap:8px;padding:22px 20px;background:var(--bg-panel);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .2s ease;}
+.guide-card:hover,.guide-card:focus-visible{border-color:var(--amber);}
+.guide-card h3{font-family:'Oswald';font-size:18px;color:var(--ink);line-height:1.25;}
+.guide-card p{color:var(--muted);font-size:14.5px;line-height:1.55;flex:1;}
+.guide-card span{color:var(--amber);font-family:'JetBrains Mono';font-size:12px;letter-spacing:.06em;}
 .ba-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .ba-gallery figure{margin:0;border:1px solid var(--line);background:var(--bg-panel);overflow:hidden;}
 .ba-gallery img{display:block;width:100%;height:auto;}
@@ -959,6 +966,24 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
 <div class="hazard"></div>
 
 <!-- ================= PRICING ================= -->
+<!-- ================= GUIAS GRATUITOS ================= -->
+<section class="guides" id="guias">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Conteúdo gratuito</div>
+      <h2>Guias gratuitos de restauração de faróis</h2>
+      <p>Quer entender o assunto antes de decidir? Leia os guias, direto ao ponto.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="guide-card" href="/guias/como-tirar-farol-amarelado.html"><h3>Como tirar farol amarelado</h3><p>Por que amarela e o passo a passo da restauração.</p><span>Ler guia →</span></a>
+      <a class="guide-card" href="/guias/materiais-para-polir-farol.html"><h3>Materiais para polir farol</h3><p>Lixas, polidor, fita e proteção UV: o que comprar.</p><span>Ler guia →</span></a>
+      <a class="guide-card" href="/guias/quanto-cobrar-restauracao-de-farol.html"><h3>Quanto cobrar pela restauração</h3><p>Monte o preço pela conta, não pelo chute.</p><span>Ler guia →</span></a>
+      <a class="guide-card" href="/guias/quanto-tempo-dura-farol-restaurado.html"><h3>Quanto tempo dura o farol restaurado</h3><p>O que faz o resultado durar mais.</p><span>Ler guia →</span></a>
+      <a class="guide-card" href="/guias/como-conseguir-clientes-restauracao-de-farol.html"><h3>Como conseguir clientes</h3><p>Antes e depois, parcerias e indicação.</p><span>Ler guia →</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="pricing" id="preco">
   <div class="wrap">
     <div class="section-head reveal" style="margin:0 auto 48px;text-align:center;max-width:600px;">
