@@ -41,14 +41,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 
-<!-- ===================================================================
-     DADOS ESTRUTURADOS — ajuda o Google a entender que isto é um produto
-     e a exibir a FAQ direto no resultado de busca.
-     IMPORTANTE: ao mudar o preço, atualize também em "price" abaixo.
-     =================================================================== -->
-
-<!-- ===================== Meta Pixel ===================== -->
+<!-- ===================== Meta Pixel (só após consentimento, LGPD) ===================== -->
 <script>
+window.loadMetaPixel=function(){
+if(window.__pixelLoaded)return;window.__pixelLoaded=true;
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -59,12 +55,13 @@ s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1080438954494395');
 fbq('track', 'PageView');
+if(window.__pixelOnReady)window.__pixelOnReady();
+};
+try{if(localStorage.getItem('cookieConsent')==='1')window.loadMetaPixel();}catch(e){}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1080438954494395&ev=PageView&noscript=1"
-alt=""/></noscript>
 <!-- =================== fim Meta Pixel =================== -->
 
+<!-- DADOS ESTRUTURADOS: ajudam buscadores e IAs a entender o produto. Ao mudar o preço, atualize "price" abaixo. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,12 +72,15 @@ alt=""/></noscript>
       "name": "Renda Extra com Faróis",
       "description": "Ebook com o método completo de restauração de faróis automotivos: passo a passo do lixamento à aplicação de polímero, lista de materiais a partir de R$35, estratégias para conseguir clientes e precificar o serviço.",
       "image": "https://rendaextracomfarois.com.br/og-image.jpg",
-      "brand": { "@type": "Brand", "name": "Jhonatan Torres" },
+      "sku": "renda-extra-com-farois-ebook",
+      "brand": { "@type": "Brand", "name": "Renda Extra com Faróis" },
       "category": "Curso e material educacional automotivo",
       "offers": {
         "@type": "Offer",
         "url": "https://pay.kiwify.com.br/BrQZppR",
         "price": "37.90",
+        "priceValidUntil": "2027-12-31",
+        "itemCondition": "https://schema.org/NewCondition",
         "priceCurrency": "BRL",
         "availability": "https://schema.org/InStock",
         "seller": { "@type": "Person", "name": "Jhonatan Torres" }
@@ -92,7 +92,7 @@ alt=""/></noscript>
       "author": { "@type": "Person", "name": "Jhonatan Torres" },
       "inLanguage": "pt-BR",
       "bookFormat": "https://schema.org/EBook",
-      "numberOfPages": "35",
+      "numberOfPages": 35,
       "about": "Restauração e polimento de faróis automotivos como fonte de renda extra"
     },
     {
@@ -307,6 +307,7 @@ header.scrolled{
   font-size:clamp(38px, 5.4vw, 68px);
   color:var(--ink);
 }
+.hero-disclaimer{margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--muted-2);max-width:560px;}
 .hero h1 .hl{
   background:linear-gradient(95deg, var(--amber-soft), var(--ember));
   -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -753,12 +754,13 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow reveal in">Método prático · 10 capítulos</div>
-      <h1 class="reveal in">Transforme sábado e domingo <span class="hl">em até R$4.000 extras por mês.</span></h1>
-      <p class="sub reveal in reveal-d1">O passo a passo completo de restauração de faróis para transformar sábado e domingo em uma renda extra real — começando com menos de R$35 no bolso, sem estrutura, sem experiência.</p>
+      <h1 class="reveal in">Restauração de faróis do zero: <span class="hl">sábado e domingo valendo renda extra.</span></h1>
+      <p class="sub reveal in reveal-d1">Simulação do método: até R$4.000 extras por mês. O passo a passo completo de restauração de faróis para transformar sábado e domingo em uma renda extra real — começando com menos de R$35 no bolso, sem estrutura, sem experiência.</p>
       <div class="hero-cta-row reveal in reveal-d2">
         <a href="https://pay.kiwify.com.br/BrQZppR" class="btn btn-primary">Quero começar agora</a>
         <a href="#modulos" class="btn btn-ghost">Ver o conteúdo</a>
       </div>
+      <p class="hero-disclaimer reveal in reveal-d3">*Valor é uma simulação com sábado e domingo cheios, não promessa de ganho. Resultados variam conforme dedicação, mercado local e execução. Não há garantia de renda.</p>
       <div class="hero-trust reveal in reveal-d3">
         <span>Método testado na prática</span>
         <span>Do zero ao primeiro cliente</span>
@@ -839,7 +841,7 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Simulação de ganhos</div>
-      <h2>Quanto isso pode pagar por final de semana</h2>
+      <h2>Quanto a restauração de faróis pode pagar por final de semana</h2>
       <p>Um serviço de restauração custa em média entre R$150 e R$500 o par. Veja quatro cenários, multiplicados por 4 finais de semana no mês.</p>
     </div>
     <div class="gauge-grid">
@@ -861,7 +863,7 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">O que tem dentro</div>
-      <h2>10 capítulos, do zero ao primeiro cliente</h2>
+      <h2>Curso de restauração de faróis: 10 capítulos, do zero ao primeiro cliente</h2>
       <p>Uma sequência real: cada capítulo entrega o que o próximo precisa. Sem enrolação, sem teoria solta.</p>
     </div>
     <div class="mod-list">
@@ -1015,8 +1017,9 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
 </div>
 
 <div class="cookie-note" id="cookieNote" role="region" aria-label="Aviso de cookies" hidden>
-  <p>Usamos cookies e o Pixel da Meta para medir visitas e melhorar os anúncios. Veja a <a href="/privacidade.html">política de privacidade</a>.</p>
-  <button type="button" class="btn btn-ghost" id="cookieOk">Entendi</button>
+  <p>Usamos cookies e o Pixel da Meta para medir visitas e melhorar os anúncios, só se você aceitar. Veja a <a href="/privacidade.html">política de privacidade</a>.</p>
+  <button type="button" class="btn btn-ghost" id="cookieNo">Recusar</button>
+  <button type="button" class="btn btn-primary" id="cookieOk">Aceitar</button>
 </div>
 
 <script>
@@ -1087,22 +1090,24 @@ const checkoutLinks = document.querySelectorAll('a[href*="pay.kiwify.com.br"]');
   });
 })();
 
-// ---- aviso de cookies (informativo) ----
+// ---- consentimento de cookies / Pixel (LGPD) ----
 (function(){
   const note = document.getElementById('cookieNote');
-  let seen = false;
-  try { seen = localStorage.getItem('cookieNoteOk') === '1'; } catch(e) {}
-  if (seen) return;
+  let saved = null;
+  try { saved = localStorage.getItem('cookieConsent'); } catch(e) {}
+  if (saved !== null) return;
   note.hidden = false;
-  document.getElementById('cookieOk').addEventListener('click', ()=>{
+  function decide(v){
     note.hidden = true;
-    try { localStorage.setItem('cookieNoteOk', '1'); } catch(e) {}
-  });
+    try { localStorage.setItem('cookieConsent', v); } catch(e) {}
+    if (v === '1' && window.loadMetaPixel) window.loadMetaPixel();
+  }
+  document.getElementById('cookieOk').addEventListener('click', ()=>decide('1'));
+  document.getElementById('cookieNo').addEventListener('click', ()=>decide('0'));
 })();
 
 // ---- eventos do Meta Pixel ----
 (function(){
-  if (typeof fbq !== 'function') return;
   const productData = {
     content_name: 'Renda Extra com Faróis',
     content_type: 'product',
@@ -1118,7 +1123,7 @@ const checkoutLinks = document.querySelectorAll('a[href*="pay.kiwify.com.br"]');
     new IntersectionObserver(function(entries, obs){
       entries.forEach(function(e){
         if (e.isIntersecting) {
-          fbq('track', 'ViewContent', productData);
+          if (typeof fbq === 'function' && window.__pixelLoaded) fbq('track', 'ViewContent', productData);
           obs.disconnect();
         }
       });
