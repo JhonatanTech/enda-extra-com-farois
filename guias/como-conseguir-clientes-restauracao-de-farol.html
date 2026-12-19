@@ -33,6 +33,9 @@ s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1080438954494395');
 fbq('track', 'PageView');
+var gs=document.createElement('script');gs.async=true;gs.src='https://www.googletagmanager.com/gtag/js?id=G-XSSV88JYZ0';document.head.appendChild(gs);
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+gtag('js',new Date());gtag('config','G-XSSV88JYZ0');
 };
 try{if(localStorage.getItem('cookieConsent')==='1')window.loadMetaPixel();}catch(e){}
 </script>
@@ -121,7 +124,7 @@ footer{margin-top:48px;font-size:13px;color:var(--muted);border-top:1px solid va
 <footer>Vergê Digital LTDA · CNPJ 64.031.478/0001-61. Conteúdo educativo. Resultados variam conforme técnica, produtos, mercado local e execução. <a href="/privacidade.html">Política de privacidade</a></footer>
 </main>
 <div class="cookie-note" id="cookieNote" role="region" aria-label="Aviso de cookies" hidden>
-  <p>Usamos cookies e o Pixel da Meta para medir visitas e melhorar os anúncios, só se você aceitar. Veja a <a href="/privacidade.html">política de privacidade</a>.</p>
+  <p>Usamos cookies, o Pixel da Meta e o Google Analytics para medir visitas e melhorar os anúncios, só se você aceitar. Veja a <a href="/privacidade.html">política de privacidade</a>.</p>
   <button type="button" id="cookieNo">Recusar</button>
   <button type="button" id="cookieOk">Aceitar</button>
 </div>
