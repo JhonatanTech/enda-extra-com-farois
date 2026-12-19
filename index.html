@@ -62,79 +62,132 @@ try{if(localStorage.getItem('cookieConsent')==='1')window.loadMetaPixel();}catch
 <!-- =================== fim Meta Pixel =================== -->
 
 <!-- DADOS ESTRUTURADOS: ajudam buscadores e IAs a entender o produto. Ao mudar o preço, atualize "price" abaixo. -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Product",
-      "@id": "https://rendaextracomfarois.com.br/#produto",
-      "name": "Renda Extra com Faróis",
-      "description": "Ebook com o método completo de restauração de faróis automotivos: passo a passo do lixamento à aplicação de polímero, lista de materiais a partir de R$35, estratégias para conseguir clientes e precificar o serviço.",
-      "image": "https://rendaextracomfarois.com.br/og-image.jpg",
-      "sku": "renda-extra-com-farois-ebook",
-      "brand": { "@type": "Brand", "name": "Renda Extra com Faróis" },
-      "category": "Curso e material educacional automotivo",
-      "offers": {
-        "@type": "Offer",
-        "url": "https://pay.kiwify.com.br/BrQZppR",
-        "price": "37.90",
-        "priceValidUntil": "2027-12-31",
-        "itemCondition": "https://schema.org/NewCondition",
-        "priceCurrency": "BRL",
-        "availability": "https://schema.org/InStock",
-        "seller": { "@type": "Person", "name": "Jhonatan Torres" }
-      }
-    },
-    {
-      "@type": "Book",
-      "name": "Renda Extra com Faróis",
-      "author": { "@type": "Person", "name": "Jhonatan Torres", "url": "https://rendaextracomfarois.com.br/" },
-      "inLanguage": "pt-BR",
-      "bookFormat": "https://schema.org/EBook",
-      "numberOfPages": 35,
-      "about": "Restauração e polimento de faróis automotivos como fonte de renda extra"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Preciso de experiência com carros pra começar?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Não. O método foi construído pra quem está começando do zero, sem oficina, sem loja e sem conhecimento técnico prévio." }
-        },
-        {
-          "@type": "Question",
-          "name": "Preciso investir muito em equipamento?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Não. O capítulo 03 mostra como começar com menos de R$35 no básico, e como evoluir pro nível profissional usando o próprio dinheiro que o serviço gera." }
-        },
-        {
-          "@type": "Question",
-          "name": "Dá pra fazer só nos finais de semana mesmo?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Sim, esse é o formato pensado no método: toda a simulação de ganhos considera apenas sábado e domingo, sem largar o que você já faz durante a semana." }
-        },
-        {
-          "@type": "Question",
-          "name": "Como eu recebo o ebook?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Acesso imediato após a confirmação do pagamento, direto no formato digital, pra você ler no celular ou computador." }
-        },
-        {
-          "@type": "Question",
-          "name": "É só teoria ou tem passo a passo prático?",
-          "acceptedAnswer": { "@type": "Answer", "text": "É 100% prático. O capítulo 04 é o processo completo de restauração explicado etapa por etapa, do jeito que é aplicado de verdade." }
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "url": "https://rendaextracomfarois.com.br/",
-      "name": "Renda Extra com Faróis",
-      "inLanguage": "pt-BR",
-      "publisher": { "@type": "Person", "name": "Jhonatan Torres" }
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Product",
+   "@id": "https://rendaextracomfarois.com.br/#produto",
+   "name": "Renda Extra com Faróis",
+   "description": "Ebook com o método completo de restauração de faróis automotivos: passo a passo do lixamento à aplicação de polímero, lista de materiais a partir de R$35, estratégias para conseguir clientes e precificar o serviço.",
+   "image": "https://rendaextracomfarois.com.br/og-image.jpg",
+   "sku": "renda-extra-com-farois-ebook",
+   "brand": {
+    "@type": "Brand",
+    "name": "Renda Extra com Faróis"
+   },
+   "category": "Curso e material educacional automotivo",
+   "offers": {
+    "@type": "Offer",
+    "url": "https://pay.kiwify.com.br/BrQZppR",
+    "price": "37.90",
+    "priceValidUntil": "2027-12-31",
+    "itemCondition": "https://schema.org/NewCondition",
+    "priceCurrency": "BRL",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://rendaextracomfarois.com.br/#autor"
     }
-  ]
-}
-</script>
+   }
+  },
+  {
+   "@type": "Book",
+   "name": "Renda Extra com Faróis",
+   "author": {
+    "@id": "https://rendaextracomfarois.com.br/#autor"
+   },
+   "inLanguage": "pt-BR",
+   "bookFormat": "https://schema.org/EBook",
+   "numberOfPages": 35,
+   "about": "Restauração e polimento de faróis automotivos como fonte de renda extra"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Preciso de experiência com carros pra começar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O método foi construído pra quem está começando do zero, sem oficina, sem loja e sem conhecimento técnico prévio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso investir muito em equipamento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O capítulo 03 mostra como começar com menos de R$35 no básico, e como evoluir pro nível profissional usando o próprio dinheiro que o serviço gera."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá pra fazer só nos finais de semana mesmo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim, esse é o formato pensado no método: toda a simulação de ganhos considera apenas sábado e domingo, sem largar o que você já faz durante a semana."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como eu recebo o ebook?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Acesso imediato após a confirmação do pagamento, direto no formato digital, pra você ler no celular ou computador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "É só teoria ou tem passo a passo prático?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É 100% prático. O capítulo 04 é o processo completo de restauração explicado etapa por etapa, do jeito que é aplicado de verdade."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "url": "https://rendaextracomfarois.com.br/",
+   "name": "Renda Extra com Faróis",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://rendaextracomfarois.com.br/#empresa"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://rendaextracomfarois.com.br/#autor",
+   "name": "Jhonatan Carvalho Torres",
+   "alternateName": "Jhonatan Torres",
+   "jobTitle": "Desenvolvedor front-end",
+   "url": "https://rendaextracomfarois.com.br/#autor",
+   "image": "https://rendaextracomfarois.com.br/autor-jhonatan-torres.webp",
+   "sameAs": [
+    "https://www.linkedin.com/in/jhonatanctorres/"
+   ],
+   "knowsAbout": [
+    "Restauração de faróis",
+    "Desenvolvimento front-end",
+    "E-commerce",
+    "SEO técnico"
+   ],
+   "description": "Começou em lava-rápidos, aprendeu restauração de faróis e tem um salão automotivo próprio. Também é desenvolvedor front-end desde 2020."
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://rendaextracomfarois.com.br/#empresa",
+   "name": "Renda Extra com Faróis",
+   "legalName": "Vergê Digital LTDA",
+   "taxID": "64.031.478/0001-61",
+   "url": "https://rendaextracomfarois.com.br/",
+   "logo": "https://rendaextracomfarois.com.br/logo.webp",
+   "founder": {
+    "@id": "https://rendaextracomfarois.com.br/#autor"
+   }
+  }
+ ]
+}</script>
 <style>
 :root{
   --bg: #0a0f16;
@@ -611,6 +664,15 @@ section{position:relative;padding:110px 0;}
 
 /* ================= PROOF (before/after) ================= */
 .proof{background:#0d131b;}
+.author{padding:80px 0;}
+.author-card{display:grid;grid-template-columns:160px 1fr;gap:32px;align-items:center;max-width:860px;padding:32px;background:var(--bg-panel);border:1px solid var(--line);}
+.author-card img{width:160px;height:160px;object-fit:cover;border:1px solid var(--line);background:#fff;}
+.author-card h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px;}
+.author-card .role{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.08em;color:var(--muted-2);text-transform:uppercase;margin-bottom:14px;}
+.author-card p{color:var(--muted);font-size:15.5px;line-height:1.65;}
+.author-card .links{margin-top:14px;font-size:14px;color:var(--muted-2);}
+.author-card .links a{color:var(--amber);}
+@media(max-width:700px){.author-card{grid-template-columns:1fr;text-align:center;justify-items:center;padding:24px;}}
 .guides{padding:80px 0;}
 .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;}
 .guide-card{display:flex;flex-direction:column;gap:8px;padding:22px 20px;background:var(--bg-panel);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .2s ease;}
@@ -966,6 +1028,22 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
 <div class="hazard"></div>
 
 <!-- ================= PRICING ================= -->
+<!-- ================= SOBRE O AUTOR ================= -->
+<section class="author" id="autor">
+  <div class="wrap">
+    <div class="author-card">
+      <img src="/autor-jhonatan-torres.webp" alt="Jhonatan Carvalho Torres, autor do ebook Renda Extra com Faróis" width="400" height="400" loading="lazy" decoding="async">
+      <div>
+        <div class="role">Sobre o autor</div>
+        <h2>Jhonatan Carvalho Torres</h2>
+        <p>Jhonatan começou em lava-rápidos, aprendeu restauração de faróis e hoje tem um salão automotivo próprio, construído com o método deste ebook.</p>
+        <p style="margin-top:10px;">Também é desenvolvedor front-end desde 2020, especializado em e-commerce. Trabalha com Magento 1 e 2, WordPress e Loja Integrada, com JavaScript, HTML, CSS e SASS, além de SEO técnico e Google Tag Manager. Já atuou no ecossistema E-agro, do Bradesco. É formado em Gestão da TI pela Fatec, técnico em Informática pela Etec e pós-graduado em Tecnologias e Inovações Web.</p>
+        <div class="links"><a href="https://www.linkedin.com/in/jhonatanctorres/" rel="me noopener" target="_blank">LinkedIn</a> · Vergê Digital LTDA · CNPJ 64.031.478/0001-61</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= GUIAS GRATUITOS ================= -->
 <section class="guides" id="guias">
   <div class="wrap">
@@ -1058,7 +1136,7 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
 <footer>
   <div class="wrap foot-row">
     <div class="logo"><img src="/logo.webp" alt="Renda Extra com Faróis — ebook de Jhonatan Torres" width="914" height="232"></div>
-    <div class="legal">Ebook <strong>Renda Extra com Faróis</strong>, de Jhonatan Torres. Este é um produto digital educacional. Resultados variam conforme dedicação, mercado local e execução — não há garantia de renda. Página de vendas independente.
+    <div class="legal">Ebook <strong>Renda Extra com Faróis</strong>, de Jhonatan Torres. Este é um produto digital educacional. Resultados variam conforme dedicação, mercado local e execução — não há garantia de renda. Página de vendas independente. Vergê Digital LTDA · CNPJ 64.031.478/0001-61.
       <div class="foot-links">
         <a href="/guias/">Guias gratuitos</a>
         <a href="/privacidade.html">Política de privacidade</a>
