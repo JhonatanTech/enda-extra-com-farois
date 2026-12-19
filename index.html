@@ -615,6 +615,13 @@ section{position:relative;padding:110px 0;}
 .ba-gallery figure{margin:0;border:1px solid var(--line);background:var(--bg-panel);overflow:hidden;}
 .ba-gallery img{display:block;width:100%;height:auto;}
 .ba-gallery .ba-wide{grid-column:1/-1;}
+.testi-head{margin:48px 0 18px;text-align:center;}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.testi{margin:0;padding:26px 24px;background:var(--bg-panel);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;}
+.testi .stars{color:var(--amber);letter-spacing:3px;font-size:16px;}
+.testi blockquote{margin:0;color:var(--muted);font-size:15px;line-height:1.65;flex:1;}
+.testi figcaption{font-family:'Oswald';font-size:16px;color:var(--ink);letter-spacing:.04em;}
+@media(max-width:800px){.testi-grid{grid-template-columns:1fr;}}
 .ba-caption{margin-top:16px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.6;}
 .proof-panel{
   display:grid;grid-template-columns:1fr 1fr;
@@ -927,6 +934,25 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
       </figure>
     </div>
     <p class="ba-caption">Resultado do tipo de restauração ensinado no método: o farol volta a ficar transparente. É o tipo de resultado que justifica R$150 a R$500 por serviço.</p>
+
+    <div class="testi-head"><div class="proof-tag">Clientes do serviço de restauração de faróis</div></div>
+    <div class="testi-grid">
+      <figure class="testi">
+        <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Meus faróis estavam bem amarelados e ficaram parecendo novos! Gostei muito do resultado e do capricho no serviço. Recomendo!”</blockquote>
+        <figcaption>Carlos</figcaption>
+      </figure>
+      <figure class="testi">
+        <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Não imaginava que a restauração dos faróis faria tanta diferença na aparência do carro. Ficou muito bom, serviço de qualidade!”</blockquote>
+        <figcaption>Gabriel</figcaption>
+      </figure>
+      <figure class="testi">
+        <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Fiz a restauração dos faróis e fiquei muito satisfeito com o resultado. Trabalho bem feito, com atenção aos detalhes. Recomendo de olhos fechados!”</blockquote>
+        <figcaption>André</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
