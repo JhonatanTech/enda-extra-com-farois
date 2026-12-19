@@ -611,6 +611,12 @@ section{position:relative;padding:110px 0;}
 
 /* ================= PROOF (before/after) ================= */
 .proof{background:#0d131b;}
+.ba-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.ba-gallery figure{margin:0;border:1px solid var(--line);background:var(--bg-panel);overflow:hidden;}
+.ba-gallery img{display:block;width:100%;height:auto;}
+.ba-gallery .ba-wide{grid-column:1/-1;}
+.ba-caption{margin-top:16px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.6;}
+@media(max-width:700px){.ba-gallery{grid-template-columns:1fr;}}
 .proof-panel{
   display:grid;grid-template-columns:1fr 1fr;
   border:1px solid var(--line);
@@ -910,20 +916,18 @@ footer .legal{color:var(--muted-2);font-size:12.5px;font-family:'JetBrains Mono'
     </div>
   </div>
   <div class="wrap" style="padding:0;">
-    <div class="proof-panel reveal">
-      <div class="proof-side before">
-        <div class="proof-tag">Antes</div>
-        <div class="lens"></div>
-        <h3>Opaco. Amarelado. Sem vida.</h3>
-        <p>Um problema comum nos carros com alguns anos de rua — e que muita gente nem sabe que tem solução barata.</p>
-      </div>
-      <div class="proof-side after">
-        <div class="proof-tag">Depois</div>
-        <div class="lens"></div>
-        <h3>Transparente. Renovado. Vendido.</h3>
-        <p>O resultado que justifica R$150 a R$500 — e que gera o próximo cliente sozinho.</p>
-      </div>
+    <div class="ba-gallery reveal">
+      <figure class="ba-wide">
+        <img src="/antes-depois-3.webp" alt="Antes e depois da restauração de farol de um Volkswagen Golf azul: farol amarelado à esquerda, transparente à direita" width="1280" height="714" loading="lazy" decoding="async">
+      </figure>
+      <figure>
+        <img src="/antes-depois-1.webp" alt="Antes e depois da restauração de farol de um Chevrolet Corsa: farol opaco e amarelado acima, transparente abaixo" width="333" height="500" loading="lazy" decoding="async">
+      </figure>
+      <figure>
+        <img src="/antes-depois-2.webp" alt="Antes e depois da restauração de farol de um Nissan Sentra prata: farol embaçado acima, transparente abaixo" width="375" height="500" loading="lazy" decoding="async">
+      </figure>
     </div>
+    <p class="ba-caption">Resultado do tipo de restauração ensinado no método: o farol volta a ficar transparente. É o tipo de resultado que justifica R$150 a R$500 por serviço.</p>
   </div>
 </section>
 
