@@ -57,7 +57,7 @@ São 10 capítulos diretos, sem teoria inútil:
 
 Um serviço de restauração custa em média entre R$150 e R$500 o par. Atendendo apenas nos finais de semana, os cenários vão de R$1.200 a mais de R$4.000 por mês.
 
-Formato: PDF, 35 páginas, acesso imediato após a compra. Leia no celular ou no computador, quantas vezes quiser.
+Formato: PDF, 42 páginas, acesso imediato após a compra. Leia no celular ou no computador, quantas vezes quiser.
 ```
 
 ---
@@ -82,7 +82,7 @@ Se a plataforma reclamar do tamanho, ambas já estão otimizadas (350 KB e 192 K
 
 ## 5. Arquivo do produto
 
-**Arquivo:** `renda_extra_com_farois.pdf` — 35 páginas, 2,4 MB
+**Arquivo:** `renda_extra_com_farois.pdf` — 42 páginas, 6,8 MB
 Bem abaixo do limite de 100 MB por arquivo.
 
 **Estrutura sugerida na área de membros:**
