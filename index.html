@@ -86,7 +86,15 @@ try{if(localStorage.getItem('cookieConsent')==='1')window.loadMetaPixel();}catch
     "@type": "Offer",
     "url": "https://pay.kiwify.com.br/BrQZppR",
     "price": "37.90",
+    "validFrom": "2026-08-07",
     "priceValidUntil": "2027-12-31",
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "BR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnFees": "https://schema.org/FreeReturn"
+    },
     "itemCondition": "https://schema.org/NewCondition",
     "priceCurrency": "BRL",
     "availability": "https://schema.org/InStock",
